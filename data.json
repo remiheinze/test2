@@ -1,30 +1,70 @@
 {
-  "updated_at": "2026-12-04T06:54:21Z",
+  "updated_at": "2026-12-04T15:30:25Z",
   "articles": [
+    {
+      "title": "Transports : le grand soir des mobilités du quotidien bute toujours sur le financement",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/04/transports-le-grand-soir-des-mobilites-du-quotidien-bute-toujours-sur-le-financement_6818221_3234.html",
+      "summary": "Quatre ans après la promesse d’Emmanuel Macron de doter les grandes métropoles françaises de RER, 29 projets de services express régionaux métropolitains sont en gestation. Si le travail de conception a considérablement avancé, leur financement se heurte à la dégradation des finances publiques."
+    },
+    {
+      "title": "L'IA, une formule magique ?",
+      "url": "https://www.bfmtv.com/economie/video-l-ia-une-formule-magique_VN-202612040570.html",
+      "summary": "Alors que les candidats expliquent la manière dont ils abordent l'IA, Didier Sanz rappelle que l'on ne résoudra pas tous les problèmes avec l'intelligence artificielle : \" On parle beaucoup des économies d'emplois que permettrait de faire l'IA, mais il faut un peu de recul. Nous ne sommes qu'aux prémices de l'IA et donc miser sur quelque chose qui n'est pas abouti pour la modernisation de l'État, c'est faire preuve d'un optimisme un peu exagéré. \"<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/-cib36MdAuWl1oN5UrlkGnXBuRE=/0x0:1280x720/800x0/images/L-IA-une-formule-magique-2395871.jpg\" />"
+    },
+    {
+      "title": "La croissance plus forte que prévu en Europe, aux États-Unis, en Chine, en Inde et dans le monde... mais pas en France: dans les prévisions de l'OCDE, l'Hexagone est l'exception",
+      "url": "https://www.bfmtv.com/economie/economie-social/france/la-croissance-plus-forte-que-prevue-en-europe-aux-etats-unis-en-chine-en-inde-et-dans-le-monde-mais-pas-en-france-dans-les-previons-de-l-ocde-l-hexagone-est-l-exception_AD-202612040425.html",
+      "summary": "L'organisation ne table plus que sur une croissance française de 0,2% cette année, soit 0,2 point de moins que lors des dernières estimations. Au contraire, le PIB mondial progresserait de 3,2%, soit 0,3 point de plus que prévu. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/5wbIbkbHrjue0uU7z-wamL_mQgk=/0x40:768x472/800x0/images/Le-batiment-du-ministere-francais-de-l-Economie-et-des-Finances-frequemment-surnomme-Bercy-a-Paris-le-17-aout-2026-a-Paris-2376233.jpg\" />"
+    },
+    {
+      "title": "30 milliards d'euros d'engagements suspendus et un déficit proche des 6%: Bercy met en garde contre la \"catastrophe\" d'une loi spéciale qui traînerait sur \"9 à 10 mois\" en cas d'absence de budget en 2027",
+      "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/30-milliards-d-euros-d-engagements-suspendus-et-un-deficit-proche-des-6-bercy-met-en-garde-contre-la-catastrophe-d-une-loi-speciale-qui-trainerait-sur-9-a-10-mois-en-cas-d-absence-de-budget-en-2027_AV-202612040421.html",
+      "summary": "Le vote du budget pour 2027 par le Parlement étant \"hautement improbable\", selon le ministre David Amiel, le gouvernement se prépare à d'autres alternatives. Bercy prévient qu'une loi spéciale aurait les conséquences les plus néfastes pour le pays.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ULStRqHrNk_rMDlZxA4slTDNm1Y=/0x106:2048x1258/800x0/images/Le-ministre-francais-de-l-Economie-des-Finances-et-de-l-Industrie-Roland-Lescure-et-le-ministre-delegue-aux-Comptes-publics-David-Amiel-le-1er-octobre-2026-2358920.jpg\" />"
+    },
+    {
+      "title": "\"On avait 100 tonnes par semaine, aujourd'hui, on en a zéro\" : l'aéroport de Vatry, dans la Marne, va cesser son activité de fret, mise à mal par la taxe sur les petits colis",
+      "url": "https://www.franceinfo.fr/economie/on-avait-100-tonnes-par-semaine-aujourd-hui-on-en-a-zero-l-aeroport-de-vatry-dans-la-marne-va-cesser-son-activite-de-fret-mise-a-mal-par-la-taxe-sur-les-petits-colis_8314905.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Dans la Marne, c'est une fermeture qui pourrait affecter l'économie locale : la fin de l'aéroport de Vatry, principalement consacré au fret. Il a vu son activité chuter, notamment après l'entrée en vigueur de la taxe sur les petits colis en provenance de Chine."
+    },
+    {
+      "title": "\"Il y a quelque chose qui ne va pas\" : des matelas chinois vendus à des prix imbattables font polémique",
+      "url": "https://www.franceinfo.fr/economie/il-y-a-quelque-chose-qui-ne-va-pas-des-matelas-chinois-vendus-a-des-prix-imbattables-font-polemique_8314890.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Vendues parfois moins de 100 euros sur des sites d'enseignes françaises, les literies chinoises séduisent les consommateurs au budget serré. Mais face à ces prix très bas, les fabricants européens dénoncent une concurrence déloyale et réclament des mesures de protection."
+    },
+    {
+      "title": "L'OCDE relève sa prévision de croissance mondiale pour 2026, mais l'abaisse pour la France",
+      "url": "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "L'activité mondiale devrait croître de 3,2% en 2026, contre 2,9% anticipés dans le précédent rapport publié en septembre, puis se renforcer à 3,3% en 2027 et 2028."
+    },
+    {
+      "title": "VIDEO. Au printemps 2024, un \"deal\" entre le ministre de l'Économie et des Finances Bruno Le Maire et Emmanuel Macron, au détriment de la dette publique",
+      "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-au-printemps-2024-un-deal-entre-le-ministre-de-l-economie-et-des-finances-bruno-le-maire-et-emmanuel-macron-au-detriment-de-la-dette-publique_8311608.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Certains le surnomment \"L'homme aux 1 000 milliards d'euros de dette\". Bruno Le Maire, locataire de Bercy pendant sept ans, est même visé par une plainte l'accusant d'avoir dissimulé l'ampleur du dérapage budgétaire de l'année 2023. Avec le témoignage exclusif de l'ancien ministre, \"Complément d'enquête\" revient sur un moment clé, à quelques mois des élections européennes de 2024."
+    },
+    {
+      "title": "VRAI OU FAUX. Le coût des niches fiscales a-t-il doublé en 20 ans ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-cout-des-niches-fiscales-a-t-il-double-en-20-ans_8291006.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "La députée socialiste Christine Pirès-Beaune a demandé au gouvernement de réduire le coût des niches fiscales, alors qu'aucun accord n'a encore été trouvé pour le budget de l'année 2027."
+    },
+    {
+      "title": "Des ultra-riches français échappent-ils à l'impôt sur le revenu ?",
+      "url": "https://www.franceinfo.fr/economie/impots/des-milliers-d-ultra-riches-francais-echappent-ils-a-l-impot-sur-le-revenu_8313870.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Un patrimoine de 5,3 milliards d’euros, zéro impôt sur le revenu et... 35 000 euros rendus par l'administration fiscale. \"Complément d'enquête\" a récupéré un document interne des services de Bercy détaillant les impôts sur le revenu en 2016 acquittés par dix foyers fiscaux parmi les 500 plus grandes fortunes de France. Ce tableau inédit illustre comment certains contribuables très aisés n'ont pas, ou quasiment pas, payé d'impôt sur le revenu il y a dix ans."
+    },
+    {
+      "title": "Budget 2027 : \"La réforme de l'abattement de 10 % est indispensable\", estime David Amiel à propos de la fiscalité des retraités",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-04-decembre-2026_8291138.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Invité du \"7.40\" vendredi 4 décembre, David Amiel, ministre de l'Action et des Comptes publics, est revenu sur les pistes envisagées par le gouvernement pour réaliser des économies supplémentaires. Il s'est également exprimé sur les incidents survenus lors du déplacement de Jordan Bardella en Guadeloupe."
+    },
     {
       "title": "Les entreprises françaises sont-elles les plus taxées au monde, comme l'affirme le président du Medef ?",
       "url": "https://www.franceinfo.fr/vrai-ou-fake/les-entreprises-francaises-sont-elles-les-plus-taxees-au-monde-comme-l-affirme-le-president-du-medef_8313231.html#xtor=RSS-3-%5Beconomie%5D",
       "summary": "Les organisations patronales ont fait part de leur colère face aux efforts demandés aux entreprises dans le budget 2027. Le patron du Medef, Patrick Martin, a affirmé qu'elles étaient les plus taxées au monde."
     },
     {
-      "title": "VIDEO. Dette de la France : et si le président Macron avait trop coupé dans les impôts ?",
-      "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-dette-de-la-france-et-si-le-president-macron-avait-trop-coupe-dans-les-impots_8311770.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "\"Complément d'enquête\" se penche sur une question qui s'est invitée dans la campagne présidentielle : la dette. Est-ce vraiment, comme on l'a beaucoup entendu dire, la hausse des dépenses publiques qui l'a fait bondir... de plus de 1 300 milliards d'euros sous la présidence Macron ?"
-    },
-    {
-      "title": "Le milliardaire qui voulait payer plus d'impôts",
-      "url": "https://www.franceinfo.fr/monde/usa/le-milliardaire-qui-voulait-payer-plus-d-impots_8312769.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Il avait 11 ans quand il a acheté ses premières actions en Bourse. L’Américain Warren Buffett, devenu l’un des hommes les plus riches du monde, est mort à 96 ans. Il s’était engagé à donner la quasi-totalité de sa fortune et appelait les autres milliardaires à donner au moins la moitié de la leur. Combien ont suivi l’exemple de ce milliardaire philanthrope ?"
-    },
-    {
-      "title": "Heures pleines et heures creuses : seriez-vous favorisé par cette option dans les nouveaux contrats d'électricité ?",
-      "url": "https://www.franceinfo.fr/economie/heures-pleines-et-heures-creuses-seriez-vous-favorise-par-cette-option-dans-les-nouveaux-contrats-d-electricite_8312919.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Jusqu'à 120 euros d'économies sur vos factures d'énergie, c'est ce que permet une optimisation des nouveaux horaires d'heures creuses, qui ont débuté mardi et concernent plus de neuf millions de foyers. Un comparateur s'est penché sur la question. Résultat : en adaptant l'utilisation de vos appareils, vous pouvez théoriquement faire de sérieuses économies."
-    },
-    {
-      "title": "\"Est-ce que j'ai bien lu ?\" : en baie de Somme, les propriétaires abasourdis par la hausse des impôts locaux",
-      "url": "https://www.franceinfo.fr/economie/immobilier/est-ce-que-j-ai-bien-lu-en-baie-de-somme-les-proprietaires-abasourdis-par-la-hausse-des-impots-locaux_8312823.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Dans la baie de Somme, les propriétaires de 43 communes vont subir une forte hausse sur les taxes foncières et d'habitation, avec une augmentation de plus de 247% de la part intercommunale. Une décision destinée à résorber la dette de 13 millions d'euros de l'agglomération."
+      "title": "L’info du jour | 4 décembre 2026 - Mi-journée",
+      "url": "https://fr.euronews.com/video/2026/12/04/linfo-du-jour-4-decembre-2026-mi-journee",
+      "summary": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 4 décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le divertissement."
     },
     {
       "title": "L’info du jour | 4 décembre 2026 - Matin",
@@ -62,9 +102,14 @@
       "summary": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 2 décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le divertissement."
     },
     {
-      "title": "L’info du jour | 1er décembre 2026 - Soir",
-      "url": "https://fr.euronews.com/video/2026/12/01/linfo-du-jour-1er-decembre-2026-soir",
-      "summary": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 1er décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le divertissement."
+      "title": "Les niches fiscales, une charge de plus en plus lourde pour les finances publiques",
+      "url": "https://www.alternatives-economiques.fr/les-niches-fiscales-une-charge-de-plus-en-plus-lourde-pour-les-finances-publiques_04-12-2026",
+      "summary": "Les 474 niches fiscales répertoriées équivalent à une perte de recettes de 3,5 points de PIB, pointe la Cour des comptes. Des dispositifs quasiment jamais réformés, même quand leur efficacité n'est pas au rendez-vous."
+    },
+    {
+      "title": "Pourquoi les entreprises françaises innovent-elles si peu ?",
+      "url": "https://www.alternatives-economiques.fr/pourquoi-les-entreprises-francaises-innovent-elles-si-peu_03-12-2026",
+      "summary": "La Cour des comptes vient de pointer du doigt l’un des problèmes clés de l’économie française&amp;nbsp;: le manque d’innovation. Le constat de la Cour ne se contente pas de souligner l’insuffisance de l’engagement français dans le domaine, il montre que notre pays recule dans les classements mondiaux et…"
     },
     {
       "title": "Dégraisser la fonction publique pour redresser les comptes, une illusoire chasse au mammouth",
