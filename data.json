@@ -1,15 +1,30 @@
 {
-  "updated_at": "2026-12-21T18:21:47Z",
+  "updated_at": "2026-12-22T01:05:15Z",
   "articles": [
+    {
+      "title": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+      "summary": "Les mesures prises par les parlementaires américains risquent de raviver les tensions entre les deux premières économies mondiales, tandis qu’elles sont aussi critiquées par les alliés européens. Le projet de loi doit encore être promulgué par Donald Trump."
+    },
     {
       "title": "Budget : « Assainir nos finances publiques ne passera pas par la tronçonneuse »",
       "url": "https://www.lemonde.fr/idees/article/2026/12/21/budget-assainir-nos-finances-publiques-ne-passera-pas-par-la-tronconneuse_6824109_3232.html",
       "summary": "Dans une tribune au « Monde », trois économistes du Public Finance Lab, Anne-Laure Delatte, Alexis Guillaume et Romane Paris, ont simulé la prolongation de la stratégie budgétaire de l’actuel gouvernement jusqu’en 2032 et ont analysé les programmes économiques de trois des candidats à la présidentielle."
     },
     {
-      "title": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html",
-      "summary": "Le professeur d’économie Bertrand Roudaut déplore, dans une tribune au « Monde », les comparaisons entre les exemples français et grec et fustige les candidats à l’élection présidentielle qui se présentent en père la rigueur en espérant se donner un gage de sérieux budgétaire."
+      "title": "Destination France : croissance, préparer le tourisme de demain - Lundi 21 décembre",
+      "url": "https://www.bfmtv.com/economie/replay-emissions/destination-france-le-tourisme-en-mouvement/video-destination-france-croissance-preparer-le-tourisme-de-demain-lundi-21-decembre_VN-202612210727.html",
+      "summary": "Ce lundi 21 décembre, Valentin-Khanh-Tâm Lambert, analyste financier senior chez Bpifrance, était l'invité de Gérald Ariano dans l'émission Destination France sur BFM Business. Retrouvez-nous un lundi sur deux sur BFM Business.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Q-aJGLa9e5WIm5ZHT0DF5sgF37c=/0x0:1280x720/800x0/images/Destination-France-croissance-preparer-le-tourisme-de-demain-Lundi-21-decembre-2405707.jpg\" />"
+    },
+    {
+      "title": "Wilfrid Galand (Montpensier Arbevel), Simon-Pierre Sengayrac (Observatoire de l'économie de la Fondation Jean-Jaurès), Olivier Lelong (SFR), et Michaël Levystone (Observatoire de la Nouvelle Eurasie) – 21/12",
+      "url": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/wilfrid-galand-montpensier-arbevel-simon-pierre-sengayrac-observatoire-de-l-economie-de-la-fondation-jean-jaures-olivier-lelong-sfr-et-michael-levystone-observatoire-de-la-nouvelle-eurasie-21-12_EN-202612210670.html",
+      "summary": "Ce lundi 21 décembre, retrouvez l'émission le 18h Eco présentée par Stéphanie Coleau sur BFM Business.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/mlALJqkz7ocPRjbb9KUQCZU1P28=/0x0:14000x14000/800x0/podcast/podcasts/principale-469_4.jpg\" />"
+    },
+    {
+      "title": "Sauvé de la faillite par Berlin il y a deux ans, le chantier naval allemand Meyer Werft pourrait être repris par l'armateur italo-suisse MSC",
+      "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/sauve-de-la-faillite-par-berlin-il-y-a-deux-ans-le-chantier-naval-allemand-meyer-werft-pourrait-etre-repris-par-l-armateur-italo-suisse-msc_AD-202612210613.html",
+      "summary": "Le ministère allemand de l'Économie a annoncé lundi 21 décembre un protocole d'accord sur une possible entrée de l'armateur italo-suisse MSC au capital du chantier naval allemand Meyer Werft, sauvé par l'État fédéral en 2024.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/LY0VhSnqnOFW6cCTOt5wCF2OoP0=/0x39:768x471/800x0/images/L-armateur-suisse-MSC-Croisieres-a-confirme-la-commande-de-deux-nouveaux-navires-aux-Chantiers-de-l-Atlantique-a-Saint-Nazaire-en-Loire-Atlantique-2083610.jpg\" />"
     },
     {
       "title": "OpenAI suspend un projet expérimental d'IA",
@@ -17,19 +32,9 @@
       "summary": "Alors qu'OpenAI se fait dépasser par Anthropic, mais pour Matthias Baccino, il n'y aura pas de faillite pour OpenAI car \"l'entreprise est au centre de l'économie de l'IA, si une difficulté majeure venait a surgir, Microsoft, Nvidia et d'autres viendrait à son secours\"<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/g7-Sd5WULwyUDAhyI9K5Hl8sD_g=/0x0:1280x720/800x0/images/OpenAI-suspend-un-projet-experimental-d-IA-2405603.jpg\" />"
     },
     {
-      "title": "L'agence Fitch salue l'adoption du budget 2027 qui éloigne \"l'incertitude politique\" mais trouve que la France ne baisse pas assez ses dépenses et a trop recours à la fiscalité",
-      "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/l-agence-fitch-salue-l-adoption-du-budget-2027-qui-eloigne-l-incertitude-politique-mais-trouve-que-la-france-ne-baisse-pas-assez-ses-depenses-et-a-trop-recours-a-la-fiscalite_AD-202612210519.html",
-      "summary": "L'agence américaine estime que le budget adopté pour 2027 ne permettra pas de réduire le déficit compte tenu de \"la hausse des charges d'intérêts\", des \"pressions sur les dépenses liées au vieillissement de la population\" et du \"ralentissement de la croissance\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Y0h7Cg8-xpJvUQaTt7FNSYuB0cg=/0x40:768x472/800x0/images/La-note-souveraine-de-la-France-menacee-de-passer-en-categorie-inferieure-par-Fitch-qui-ouvre-le-bal-des-revues-d-automne-des-agences-de-notation-2136516.jpg\" />"
-    },
-    {
-      "title": "L'éco du monde : Le bilan éco. de l'année dans le monde – 21/12",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-le-bilan-eco-de-l-annee-dans-le-monde-21-12_EN-202612210491.html",
-      "summary": "Ce lundi 21 décembre, Claire Dissaux, responsable des études macroéconomiques du Groupe AXA, a abordé les bouleversements économiques positifs et négatifs dans le monde, ainsi que le fait majeur à suivre en 2027 en termes de croissance, dans l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à voir ou écouter du lundi au vendredi sur BFM Business.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/IBWbDDB6EziPgYCnACkee0Wv1ug=/0x0:14000x14000/800x0/podcast/podcasts/principale-68_2.jpg\" />"
-    },
-    {
-      "title": "L'éco du monde : Le bilan éco. de l'année dans le monde - 21/12",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-l-eco-du-monde-le-bilan-eco-de-l-annee-dans-le-monde-21-12_VN-202612210492.html",
-      "summary": "Ce lundi 21 décembre, Claire Dissaux, responsable des études macroéconomiques du Groupe AXA, a abordé les bouleversements économiques positifs et négatifs dans le monde, ainsi que le fait majeur à suivre en 2027 en termes de croissance, dans l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à voir ou écouter du lundi au vendredi sur BFM Business.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/fJ7VoyBujvdng5tk8eMCfADHMsI=/0x0:1280x720/800x0/images/L-eco-du-monde-Le-bilan-eco-de-l-annee-dans-le-monde-21-12-2405537.jpg\" />"
+      "title": "En 2027, 900 suppressions de postes annoncées à France Travail, les syndicats inquiets",
+      "url": "https://www.franceinfo.fr/economie/emploi/en-2027-900-suppressions-de-postes-annoncees-a-france-travail-les-syndicats-inquiets_8338844.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "La subvention à l'agence en charge d'aider les demandeurs d'emploi doit également baisser de 125 millions d'euros supplémentaires dans la version finale du budget."
     },
     {
       "title": "Pourquoi plusieurs mesures du budget 2027 risquent d'être retoquées ?",
