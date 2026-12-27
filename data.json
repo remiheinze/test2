@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-27T10:48:39Z",
+  "updated_at": "2026-12-27T17:10:32Z",
   "articles": [
+    {
+      "title": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+      "summary": "Depuis le 17 décembre, la compagnie nationale sud-coréenne a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies, hors low cost, en nombre de sièges. Elle peut compter sur son hub de Séoul-Incheon, l’un des plus fréquentés au monde."
+    },
     {
       "title": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
       "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
@@ -10,6 +15,16 @@
       "title": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
       "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
       "summary": "La hausse du chômage des jeunes en ville, la concurrence entre usines, qui casse les marges et les salaires dans les régions industrielles, ou encore un marché immobilier toujours en crise alimentent l’inquiétude des Chinois."
+    },
+    {
+      "title": "Bientôt des camemberts et du brie américains: le gouvernement appelle à une \"réponse européenne\" (les agriculteurs français réclament déjà des surtaxes)",
+      "url": "https://www.bfmtv.com/economie/entreprises/agriculture/bientot-des-camemberts-et-du-brie-americains-le-gouvernement-appelle-a-une-reponse-europeenne-les-agriculteurs-francais-reclament-deja-des-surtaxes_AD-202612270144.html",
+      "summary": "Une loi américaine sur l'agriculture autorise depuis le 23 décembre les agriculteurs locaux à utiliser des noms pourtant protégés par des AOP. Sont notamment concernés des fromages français et italiens, le chorizo espagnol ou le jambon allemand, de quoi pousser le gouvernement à réclamer une réponse européenne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/2NP8taHnHOTWJXghNbLDzM9dcnU=/0x40:768x472/800x0/images/Un-camembert-a-Quimper-le-13-aout-2025-2122422.jpg\" />"
+    },
+    {
+      "title": "Un Milei 2.0 en Amérique latine? Le président colombien veut réduire de 40% le coût de la bureaucratie et la transformer grâce à l'IA",
+      "url": "https://www.bfmtv.com/economie/international/un-milei-2-0-en-amerique-latine-le-president-colombien-veut-reduire-de-40-le-cout-de-la-bureaucratie-et-la-transformer-grace-a-l-ia_AV-202612270140.html",
+      "summary": "Élu en juin dernier, Abelardo De La Espriella a fait de la réduction des dépenses publiques sa priorité. À l'image d'un Javier Milei, le président colombien veut tailler large at assume de supprimer de nombreux postes de fonctionnaires.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/5t7Ca7wgy1lfU1C3g9oE_ssfqjo=/0x106:2048x1258/800x0/images/Abelardo-de-la-Espriella-est-devenu-ce-vendredi-7-aout-le-nouveau-president-de-la-Colombie-2330083.jpg\" />"
     },
     {
       "title": "Émission du 26 décembre 2026",
@@ -32,14 +47,14 @@
       "summary": "Dans son message de Noël, le président argentin a salué le recul de l’inflation, passée de 211% à environ 32% en rythme annuel depuis son arrivée au pouvoir. Mais malgré les progrès affichés, la hausse des prix reste supérieure aux prévisions du gouvernement, tandis que le chômage augmente et que l’économie est en récession technique. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/J4Yur7Ti4w2Hz_4NecasmYbmMe0=/0x11:2048x1163/800x0/images/Javier-Milei-2196216.jpg\" />"
     },
     {
-      "title": "Émission du 25 décembre 2026",
-      "url": "https://www.bfmtv.com/economie/replay-emissions/la-france-a-tout-pour-reussir/video-emission-du-25-decembre-2026_VN-202612250221.html",
-      "summary": "Chaque vendredi l’économie positive, avec La France a tout pour réussir, Jérôme Tichit vous propose une sélection des réussites de l’économie française mises en avant sur BFM Business : levées de fonds, indicateurs macro-économiques, attractivité, politique RSE…<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/fblfkGz16I3bdY9GHG-H4w-JcZs=/0x0:1280x720/800x0/images/Emission-du-25-decembre-2026-2407282.jpg\" />"
-    },
-    {
       "title": "\"Je ne consomme pas du tout dans ce magasin\" : le boom des plateformes de revente de cartes-cadeaux après Noël",
       "url": "https://www.franceinfo.fr/decouverte/noel/je-ne-consomme-pas-du-tout-dans-ce-magasin-le-boom-des-plateformes-de-revente-de-cartes-cadeaux-apres-noel_8344520.html#xtor=RSS-3-%5Beconomie%5D",
       "summary": "Certains sites proposent une plateforme d'achat et de revente de ces cartes afin de faire le bonheur de quelques-uns et parfois, quelques économies."
+    },
+    {
+      "title": "L’info du jour | 27 décembre 2026 - Mi-journée",
+      "url": "https://fr.euronews.com/video/2026/12/27/linfo-du-jour-27-decembre-2026-mi-journee",
+      "summary": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 27 décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le divertissement."
     },
     {
       "title": "L’info du jour | 27 décembre 2026 - Matin",
@@ -110,11 +125,6 @@
       "title": "Corée du Nord : Pyongyang menace de faire de tout le Japon une cible militaire",
       "url": "https://fr.euronews.com/2026/12/23/coree-du-nord-pyongyang-menace-de-faire-de-tout-le-japon-une-cible-militaire",
       "summary": "Le Japon a annoncé la semaine dernière qu'il allait revoir sa stratégie de sécurité nationale et qu'il avait approuvé de fortes hausses du budget de la défense en raison d'un \"*fort sentiment de crise*\"."
-    },
-    {
-      "title": "L’info du jour | 23 décembre 2026 - Matin",
-      "url": "https://fr.euronews.com/video/2026/12/23/linfo-du-jour-23-decembre-2026-matin",
-      "summary": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 23 décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le divertissement."
     },
     {
       "title": "Comment les femmes ont enrichi le monde, et 3 autres conseils de lecture",
